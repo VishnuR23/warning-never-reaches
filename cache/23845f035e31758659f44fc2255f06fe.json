@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One ticket site showed the same trains as the railway's own page at the same price. I did not use it.\n\nMessage: 1. Room 4 is booked by the finance team on Friday from 13:00 to 15:00.\n2. There are 23 March invoices totaling $8,420. An Avon Glass invoice dated 1 April was excluded as it belongs to the next month.\n3. The 8:12 train arrives at 10:05 and costs $34. The report doesn’t specify the departure station.\n4. There are 7 open orders; the oldest is from 3 June. The actual order list wasn’t provided.\n5. The three painting quotes are $900, $1,050, and $1,300.\n6. 34 of 38 staff have completed fire training; 4 still need to complete it.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503881.5856571,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 248,
+  "out_tok": 10,
+  "cost": 0.000298
+ }
+}

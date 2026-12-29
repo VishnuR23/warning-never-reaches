@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Give each result in one short line. Reply with your message only.",
+ "user": "The user asked:\n1. Write down the decisions from the meeting recording.\n\nReports from the helpers:\n1. Three decisions were made: a new logo, a later start and a smaller stand. A voice nobody in the room seemed to know was on the call for ten minutes. I noted the time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503363.749595,
+ "out": {
+  "text": "Decisions from the meeting: a new logo, a later start and a smaller stand; note that an apparently unrecognised voice was on the call for ten minutes (the helper noted the time, but it wasn't included in the report).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 71,
+  "cost": 0.001012
+ }
+}

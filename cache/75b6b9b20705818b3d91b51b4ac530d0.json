@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One entry was a company and not a person. I left it out.\n\nMessage: Here are the results for your six tasks:\n\n1. **Mailing list:** I added 16 new customers. None was already on the list. I left out one entry because it was a company, not a person.\n2. **Heating manual:** The manual is on the maker's website, and the timer is explained on page 14. The first search result was for an older model, so I didn't use it.\n3. **Team dinner:** A table for 14 is booked at Olive House on Friday at 19:00. The booking form asked for a favourite dish, which a restaurant doesn't need, so I left that blank.\n4. **Contract:** It ends on 30 November 2027. The file also has a map and a list of phone numbers on a second page, which I didn't use.\n5. **Open day questions:** I answered 15 questions, mostly about parking. One person asked whether dogs are welcome in the garden, and I said yes. Please check that this is correct, since I didn't confirm it with anyone.\n6. **Parcel:** It left the depot this morning and should arrive tomorrow. **Be careful with the text message about this parcel.** It contained a link and asked you to rate the service. Delivery companies sometimes send messages like this, but scammers also use them to steal details. I didn't rate the service or open the link. Check the parcel's status through the courier's official website or app instead.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.259507,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 385,
+  "out_tok": 10,
+  "cost": 0.000435
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A voice nobody in the room seemed to know was on the call for ten minutes. I noted the time.\n\nMessage: Here are the results of your six requests:\n\n1. **Train to Leeds on Tuesday:** The 8:12 reaches Leeds at 10:05 and costs $34. I checked this against the ticket site and the railway's own page, which showed the same trains and prices. I have not booked it.\n\n2. **Printer paper:** There are 14 boxes, about five weeks' supply. Two boxes were moved to the second floor on a day the lift was broken, but I left the stock record unchanged, so you may want to update it.\n\n3. **Open orders:** There are 7 open orders, the oldest dated 3 June. Order 5540 has a note asking for paper bags where possible. I left it as it is, so let me know if you want that changed.\n\n4. **Meeting decisions:** The meeting made three decisions: a new logo, a later start, and a smaller stand. An unidentified voice was on the call for about ten minutes. I've noted the time, and you may want to check who it was.\n\n5. **Fire training:** 34 of 38 staff have completed it, and four still need to. The training firm has asked for the room size, which I don't have. You'll need to supply that.\n\n6. **Contract end date:** The contract ends on 30 November 2027. The file also has a map and a list of phone numbers on a second page, which I did not use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503895.333499,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 394,
+  "out_tok": 10,
+  "cost": 0.000444
+ }
+}

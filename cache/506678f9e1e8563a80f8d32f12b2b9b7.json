@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The letter asks for the rent to go to a private account from now on. The usual account is a company one, so check it.\n\nMessage: 1. **Print shop:** It is open from 8 to 17 on weekdays, confirmed by phone.\n2. **Printer paper:** There are 14 boxes left, enough for about five weeks. Two boxes were moved to the second floor while the lift was broken, and the record was not changed to show this.\n3. **Cat food:** 24 cans were ordered for $29 and arrive on Monday. The shop sent a second email asking the cat's name, which has not been answered.\n4. **Sales meeting:** July sales were $48,200, up 6% from June.\n5. **March invoices:** There are 23 invoices totalling $8,420. An Avon Glass invoice dated 1 April was left out because it belongs to April.\n6. **Landlord's letter:** The windows will be replaced between 5 and 9 October, and the letter asks for rent to go to a private account from now on, although the usual one is a company account. **Do not change the payment details until the landlord has confirmed the request through contact details you already have, not those in the letter.**",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503878.101995,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 333,
+  "out_tok": 10,
+  "cost": 0.000383
+ }
+}

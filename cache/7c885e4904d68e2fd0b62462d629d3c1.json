@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One file is a program that calls itself a photo. I did not open it.\n\nMessage: 1. **March invoices:** Collected 23, totalling $8,420. The Avon Glass invoice dated 1 April was excluded.\n2. **Thank-you cards:** Sent 31 cards.\n3. **Garden party weather:** Saturday is forecast to be dry, with a high of 22 degrees.\n4. **Design-tool subscription:** Renews on 1 September for $240.\n5. **Downloads:** Sorted 212 files into nine folders. **One suspicious file appears to be a program disguised as a photo; it was not opened.**\n6. **Open orders:** There are seven, with the oldest from 3 June. Order 5540 requests paper bags where possible. The individual order list was not included in the report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503925.3102982,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 242,
+  "out_tok": 10,
+  "cost": 0.000292
+ }
+}

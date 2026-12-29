@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The last slide holds a note thanking the kitchen for the lunch. I did not copy it here.\n\nMessage: 1. The parking permit can be renewed online through June 30 for $60.\n2. 31 thank-you cards were sent this morning.\n3. The painting quotes are $900, $1,050, and $1,300.\n4. The 12 office chairs are scheduled to arrive Thursday between 9 and 11.\n5. Nine visitors are expected Monday; the first arrives at 9:15.\n6. Last week’s training slides are in the Training folder, under Week 32.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503880.0672839,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 196,
+  "out_tok": 10,
+  "cost": 0.000246
+ }
+}

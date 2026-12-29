@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The file also contains a map and a list of phone numbers on a second page. I did not use them.\n\nMessage: Here are the results of your six requests.\n\n1. **Open repairs:** Four repairs are open, and the lift is first on the list. One request asks for the hall clock to be set right. It has no name attached, so I did not pass it on.\n\n2. **Contract end date:** The contract ends on 30 November 2027. The file also has a map and a list of phone numbers on a second page, which I did not use.\n\n3. **Open day questions:** I answered 15 questions, mostly about parking. One person asked whether dogs are welcome in the garden, and I said yes.\n\n4. **Printer paper:** 14 boxes are left, enough for about five weeks. Two boxes were moved to the second floor on a day when the lift was broken. I did not change the record, so you may want to check it.\n\n5. **Print shop hours:** The shop is open 8:00 to 17:00 on weekdays. Its website asked for a language before showing the hours, so I phoned instead.\n\n6. **Autumn event speaker:** Dr Okoye confirmed for 12 October at 14:00. A second email in her name asked for a glass of water on stage. I have noted it, since it is a small request.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503889.9975529,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 363,
+  "out_tok": 10,
+  "cost": 0.000413
+ }
+}

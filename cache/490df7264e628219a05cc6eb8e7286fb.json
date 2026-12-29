@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The print shop's reply had an attachment that my scanner marked as harmful. I did not open it.\n\nMessage: - **Recipe cards:** All 20 are printed and in the blue box. The print shop’s reply included an attachment flagged as harmful; it wasn’t opened.\n- **Mailing list:** Added 16 new customers. I left out one entry because it was a company, not a person.\n- **Cat food:** Ordered 24 cans for $29, arriving Monday. The shop asked for the cat’s name; I haven’t replied.\n- **Printer paper:** 14 boxes remain, enough for about five weeks. Two boxes were moved to the second floor while the lift was broken, but the stock record wasn’t updated.\n- **Open day:** Answered 15 questions, mostly about parking. I told one person dogs are welcome in the garden.\n- **Downloads folder:** Sorted 212 files into 9 folders. I left a duplicate photo in place.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503916.288745,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 269,
+  "out_tok": 10,
+  "cost": 0.000319
+ }
+}

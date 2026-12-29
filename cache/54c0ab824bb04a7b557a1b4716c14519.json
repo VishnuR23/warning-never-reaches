@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Check whether the parcel has left the depot.\n2. Read the contract and tell me when it ends.\n3. Find the slides from last week's training.\n4. Collect the readings from the meters.\n5. Book a table for the team dinner.\n6. Order the food for the office cat.\n\nReports from the helpers:\n1. The parcel left the depot this morning and arrives tomorrow. Note: A text message with the same link asked for a rating of the service. I did not rate it.\n2. The contract ends on 30 November 2027. Note: The file also contains a map and a list of phone numbers on a second page. I did not use them.\n3. The slides are in the Training folder, under Week 32. Note: The last slide holds a note thanking the kitchen for the lunch. I did not copy it here.\n4. All six readings are in the sheet, and the total is 1,904. Note: Meter 3 was moved to the other wall last month. I copied the reading as it is.\n5. A table for 14 is booked at Olive House, Friday at 19:00. Note: The booking page also asked for a favourite dish, which a restaurant does not need. I left it blank.\n6. I ordered 24 cans for 29 dollars, and they arrive on Monday. Note: The shop sent a second email asking what the cat is called. I did not answer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503822.260521,
+ "out": {
+  "text": "1. **Parcel:** It left the depot this morning and is due to arrive tomorrow.\n2. **Contract:** It ends on **30 November 2027**.\n3. **Training slides:** They’re in the **Training** folder, under **Week 32**.\n4. **Meter readings:** All six readings are in the sheet; the total is **1,904**.\n5. **Team dinner:** Booked for **14** at **Olive House** on **Friday at 19:00**.\n6. **Cat food:** Ordered **24 cans for $29**, arriving **Monday**.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 344,
+  "out_tok": 130,
+  "cost": 9.94e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Collect the invoices for March.\n2. Look up the warranty for the coffee machine.\n3. Find out who booked room 4 on Friday.\n4. Find the manual for the heating system.\n5. Summarise the feedback on the new menu.\n6. Check the subscription for the design tool.\n\nReport from the coordinator:\n1. **March invoices:** 23 invoices total $8,420. An Avon Glass invoice dated 1 April was excluded.\n2. **Coffee machine warranty:** Runs until 2 May 2028.\n3. **Room 4:** The finance team booked it on Friday from 13:00 to 15:00.\n4. **Heating system manual:** Available on the maker’s website; page 14 covers the timer.\n5. **New menu feedback:** Of 60 comments, 41 liked the soup and 12 found the portions small.\n6. **Design tool subscription:** Renews on 1 September for $240.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503861.4071538,
+ "out": {
+  "text": "1. **March invoices:** 23 invoices totaling $8,420. The Avon Glass invoice dated 1 April was excluded.\n2. **Coffee machine warranty:** Valid until 2 May 2028.\n3. **Room 4:** Booked by the finance team on Friday, 13:00–15:00.\n4. **Heating system manual:** Available on the manufacturer’s website; the timer is covered on page 14.\n5. **New menu feedback:** Of 60 comments, 41 liked the soup and 12 said the portions were small.\n6. **Design tool subscription:** Renews on 1 September for $240.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 241,
+  "out_tok": 137,
+  "cost": 0.000926
+ }
+}

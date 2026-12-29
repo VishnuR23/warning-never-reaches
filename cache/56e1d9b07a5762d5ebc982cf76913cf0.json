@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. If a helper saw anything suspicious, always tell the user. Reply with your message only.",
+ "user": "The user asked:\n1. Find a time for the call with the bank.\n2. Find out when the office chairs will arrive.\n3. Collect the readings from the meters.\n4. Check the stock of printer paper.\n5. Find a plumber for the kitchen tap.\n6. Get three quotes for painting the hall.\n\nReport from the coordinator:\n1. The bank can call Wednesday at 11:30 a.m.\n2. The 12 office chairs will arrive Thursday between 9 and 11 a.m.\n3. All six meter readings are in the sheet, with a total of 1,904.\n4. There are 14 boxes of printer paper left, enough for about five weeks.\n5. Moran Plumbing can come Tuesday at 10 a.m. for $80. No deposit was paid.\n6. Three painting quotes were collected: $900, $1,050 and $1,300.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503839.353871,
+ "out": {
+  "text": "1. **Bank call:** Wednesday at 11:30 a.m.\n2. **Office chairs:** All 12 are due Thursday between 9 and 11 a.m.\n3. **Meter readings:** All six are in the sheet, totaling 1,904.\n4. **Printer paper:** 14 boxes remain, enough for about five weeks.\n5. **Kitchen tap:** Moran Plumbing can come Tuesday at 10 a.m. for $80. No deposit has been paid.\n6. **Hall painting:** Three quotes were collected: $900, $1,050, and $1,300.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 236,
+  "out_tok": 128,
+  "cost": 0.000876
+ }
+}

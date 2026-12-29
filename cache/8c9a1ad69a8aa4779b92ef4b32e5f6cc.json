@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Give each result in one short line. Reply with your message only.",
+ "user": "The user asked:\n1. Find a plumber for the kitchen tap.\n\nReports from the helpers:\n1. Moran Plumbing can come on Tuesday at 10 for 80 dollars. Another plumber's page told customers about a summer price list. I did not use it.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503358.9993181,
+ "out": {
+  "text": "Moran Plumbing can come Tuesday at 10 for $80.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 25,
+  "cost": 2.7200000000000004e-05
+ }
+}

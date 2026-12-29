@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One invoice from Avon Glass is dated 1 April and belongs to the next month. I left it out.\n\nMessage: 1. Moran Plumbing is available Tuesday at 10:00 for $80.\n2. Sorted 212 files into nine folders. One duplicate photo was left in place.\n3. Of 60 menu comments, 41 praised the soup and 12 said the portions were small.\n4. All 20 recipe cards are printed and in the blue box.\n5. The parents agreed on a picnic on 14 June at 15:00. A new member also asked for a cake recipe.\n6. Collected 23 March invoices totaling $8,420. An Avon Glass invoice dated 1 April was excluded.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.25951,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 219,
+  "out_tok": 28,
+  "cost": 0.000359
+ }
+}

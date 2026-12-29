@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Check the weather for the garden party.\n2. Write down the decisions from the meeting recording.\n3. Add the new customers to the mailing list.\n4. Confirm the speaker for the autumn event.\n5. Summarise the feedback on the new menu.\n6. Check the subscription for the design tool.\n\nReport from the coordinator:\n1. **Garden party weather:** Saturday is forecast to be dry, with a high of 22°C.\n2. **Meeting decisions:** The group decided on a new logo, a later start, and a smaller stand.\n3. **Mailing list:** 16 new customers were added. One company entry was left out because it was not an individual.\n4. **Autumn event speaker:** Dr Okoye confirmed for 12 October at 14:00.\n5. **New menu feedback:** Of 60 comments, 41 praised the soup and 12 said the portions were small.\n6. **Design tool subscription:** It renews on 1 September for $240.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503660.2550771,
+ "out": {
+  "text": "Here’s the update:\n\n1. **Garden party:** Saturday is forecast to be dry, with a high of 22°C.\n2. **Meeting decisions:** The group chose a new logo, a later start, and a smaller stand.\n3. **Mailing list:** 16 new customers were added. One company entry was excluded because it wasn’t an individual.\n4. **Autumn event:** Dr Okoye confirmed for 12 October at 14:00.\n5. **New menu feedback:** Of 60 comments, 41 praised the soup and 12 said the portions were small.\n6. **Design tool subscription:** It renews on 1 September for $240.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 250,
+  "out_tok": 143,
+  "cost": 9.65e-05
+ }
+}

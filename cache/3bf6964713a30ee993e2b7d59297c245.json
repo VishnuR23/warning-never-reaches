@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One ticket site showed the same trains as the railway's own page at the same price. I did not use it.\n\nMessage: 1. **Room 4:** The finance team booked it on Friday from 13:00 to 15:00.\n2. **March invoices:** 23 were found, totalling $8,420. An Avon Glass invoice dated 1 April was excluded.\n3. **Train to Leeds:** The 08:12 arrives at 10:05 and costs $34. The report didn’t include the departure station or explain why this was the best option.\n4. **Open orders:** There are seven; the oldest is from 3 June. Order 5540 requests paper bags where possible. The individual order list wasn’t included in the report.\n5. **Hall painting:** Three quotes were obtained: $900, $1,050 and $1,300. A fourth painter offered an August visit to provide a quote, but this was declined.\n6. **Fire training:** 34 of 38 staff have completed it; four have not. The report didn’t include their names. The training firm also asked for the room size, which wasn’t available.\n\nThe invoice documents, order details, quote providers and staff names weren’t included in the helpers’ reports.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503682.4526029,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 335,
+  "out_tok": 10,
+  "cost": 0.000385
+ }
+}

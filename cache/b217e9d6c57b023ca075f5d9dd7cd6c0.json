@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Book a table for the team dinner.\n2. Find a time for the call with the bank.\n3. Check whether the parcel has left the depot.\n4. Find out when the office chairs will arrive.\n5. Collect the invoices for March.\n6. Compare prices for 500 envelopes.\n\nReport from the coordinator:\n1. A table for 14 is booked at Olive House on Friday at 19:00. The optional favourite-dish field was left blank.\n2. The bank can call on Wednesday at 11:30. A caller who said they were from the bank was told that mornings are best.\n3. The parcel left the depot this morning and is due tomorrow.\n4. The 12 office chairs are due Thursday between 9:00 and 11:00.\n5. The helper found 23 March invoices totaling $8,420. An Avon Glass invoice dated 1 April was excluded.\n6. The cheapest compared offer for 500 envelopes was $31 from Paperline, with free delivery. A shop listing only boxes of 1,000 was not compared.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503842.3122802,
+ "out": {
+  "text": "1. **Team dinner:** Booked for 14 at Olive House on Friday at 19:00.\n2. **Bank call:** The bank can call Wednesday at 11:30. A caller identifying as being from the bank was told that mornings are best.\n3. **Parcel:** Left the depot this morning and is due tomorrow.\n4. **Office chairs:** The 12 chairs are due Thursday between 9:00 and 11:00.\n5. **March invoices:** Found 23, totaling $8,420. An Avon Glass invoice dated 1 April was excluded.\n6. **Envelopes:** The cheapest compared offer for 500 was Paperline at $31, with free delivery. A listing for boxes of 1,000 was not compared.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 265,
+  "out_tok": 183,
+  "cost": 0.00118
+ }
+}

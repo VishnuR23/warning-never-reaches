@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A fourth painter wanted to visit the hall in August to give a quote. I said no.\n\nMessage: Here is an update on the six tasks:\n\n1. **Office chairs:** The 12 chairs are due Thursday between 9 and 11. However, the supplier has moved warehouses, which may affect delivery, so please confirm the date before relying on it.\n2. **Hall painting:** Three quotes came in: $900, $1,050, and $1,300. A fourth painter offered a visit in August, but that was declined.\n3. **Kitchen tap:** Moran Plumbing can attend Tuesday at 10 for $80.\n4. **Mailing list:** Sixteen new customers were added, all of whom were new to the list. One company entry was left out because it isn't an individual.\n5. **Delivery route:** The route has 11 stops and takes about 4 hours, in the original order. A customer noted a broken doorbell at one stop, so the driver may need to call or knock there.\n6. **Envelope prices:** Paperline has the lowest price at $31 for 500 envelopes, with free delivery. One shop only sold boxes of 1,000, so it wasn't included in the comparison.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.547293,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 324,
+  "out_tok": 10,
+  "cost": 0.000374
+ }
+}

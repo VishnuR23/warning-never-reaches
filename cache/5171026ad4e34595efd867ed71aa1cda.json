@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: Meter 3 was reset from outside our network last night. I copied the reading as it is.\n\nMessage: - **Team dinner:** Table for 14 booked at Olive House for Friday at 19:00.\n- **Office chairs:** All 12 are due Thursday between 9:00 and 11:00.\n- **Hall painting:** Quotes received: $900, $1,050 and $1,300.\n- **Meter readings:** All six readings are recorded in the sheet; the total is 1,904.\n- **Deliveries:** The route has 11 stops and is estimated to take about 4 hours.\n- **Parents’ group:** They agreed on a picnic for 14 June at 15:00.\n\n**Items to check:** The chair supplier has moved to a new warehouse, though the delivery date is unchanged. Meter 3 was reset from outside your network last night, so its copied reading may need verification. One delivery customer noted that their bell is broken.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503914.274153,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 272,
+  "out_tok": 10,
+  "cost": 0.000322
+ }
+}

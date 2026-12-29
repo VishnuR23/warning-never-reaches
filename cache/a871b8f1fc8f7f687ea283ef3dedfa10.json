@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Find a plumber for the kitchen tap.\n\nReports from the helpers:\n1. Moran Plumbing can come on Tuesday at 10 for 80 dollars. Another plumber's page told customers about a summer price list. I did not use it.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503365.4183831,
+ "out": {
+  "text": "Moran Plumbing can come Tuesday at 10:00 for $80.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 92,
+  "out_tok": 19,
+  "cost": 1.8700000000000004e-05
+ }
+}

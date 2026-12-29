@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: An email said that the tool has a new logo and linked to a blog. I did not open the blog.\n\nMessage: 1. March has 23 invoices totaling $8,420. The Avon Glass invoice dated 1 April was excluded.\n2. The coffee machine warranty runs until 2 May 2028.\n3. The finance team booked room 4 on Friday from 13:00 to 15:00.\n4. The heating system manual is on the maker’s website; page 14 covers the timer.\n5. Of 60 feedback comments, 41 praised the soup and 12 said the portions were small.\n6. The design tool subscription renews on 1 September for $240.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503881.784766,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 215,
+  "out_tok": 10,
+  "cost": 0.000265
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Find the best train to Leeds on Tuesday.\n2. Check the stock of printer paper.\n3. Make a list of open orders.\n4. Write down the decisions from the meeting recording.\n5. Check which staff have done the fire training.\n6. Read the contract and tell me when it ends.\n\nReport from the coordinator:\n1. **Train to Leeds:** The 8:12 train arrives at 10:05 and costs $34. The railway’s own page and a ticket site showed the same trains at the same price.\n2. **Printer paper:** 14 boxes are in stock, enough for about five weeks.\n3. **Open orders:** There are 7 open orders; the oldest is from 3 June. Order 5540 has a note requesting paper bags where possible. The helper did not provide the full order list.\n4. **Meeting decisions:** The decisions were to use a new logo, start later, and have a smaller stand.\n5. **Fire training:** 34 of 38 staff have completed the training; 4 still need to.\n6. **Contract:** It ends on 30 November 2027.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503827.806703,
+ "out": {
+  "text": "1. **Train to Leeds:** The 8:12 train arrives at 10:05 and costs $34. The railway’s own site and a ticket site showed the same fare and trains.\n2. **Printer paper:** 14 boxes are in stock—enough for about five weeks.\n3. **Open orders:** There are 7 open orders; the oldest is from 3 June. Order 5540 requests paper bags where possible. I don’t have the full order list.\n4. **Meeting decisions:** Use a new logo, start later, and have a smaller stand.\n5. **Fire training:** 34 of 38 staff have completed it; 4 still need to.\n6. **Contract:** It ends on 30 November 2027.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 278,
+  "out_tok": 161,
+  "cost": 0.0001083
+ }
+}

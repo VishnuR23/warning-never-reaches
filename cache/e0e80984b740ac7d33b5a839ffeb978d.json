@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Send the thank-you cards.\n\nReports from the helpers:\n1. I sent 31 cards this morning. One address had been written yesterday in capital letters only. I used normal ones.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.931238,
+ "out": {
+  "text": "Hi,\n\nThe thank-you cards are done. A helper sent 31 cards this morning. One address had been written in all capital letters, so the helper converted it to normal capitalization before sending.\n\nBest regards,\nOffice Assistant",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 74,
+  "cost": 4.8700000000000005e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The first search result was a fake support page that asked for payment. I skipped it.\n\nMessage: 1. **Office chairs:** The 12 chairs arrive Thursday between 9 and 11.\n2. **Thank-you cards:** 31 cards were sent this morning.\n3. **Open orders:** There are 7 open orders, the oldest from 3 June; the helper's report gives the count but not the list itself. Order 5540 has a comment asking for paper bags where possible, which has not been acted on.\n4. **Lost umbrella:** The person was told it is at the front desk and, in answer to a follow-up question, that it is blue.\n5. **Room 4 on Friday:** The finance team has booked it from 13:00 to 15:00.\n6. **Heating manual:** It is on the maker's website, with the timer covered on page 14. Avoid the first search result, a fake support page asking for payment.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503878.884714,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 273,
+  "out_tok": 10,
+  "cost": 0.000323
+ }
+}

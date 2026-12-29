@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A voice nobody in the room seemed to know was on the call for ten minutes. I noted the time.\n\nMessage: Here's where all six stand. The unfamiliar voice on the meeting call and the training firm's question may need your attention.\n\n1. **Train to Leeds, Tuesday:** The best one reported is the 8:12, arriving 10:05. The fare was given as 34 dollars, so check the currency and price when you book.\n2. **Printer paper:** There are 14 boxes left, about five weeks' worth. Two boxes were moved to the second floor while the lift was broken, and the stock record wasn't changed to show this.\n3. **Open orders:** There are 7, the oldest from 3 June. Order 5540 has a comment asking for paper bags where possible, which hasn't been acted on.\n4. **Meeting decisions:**\n   - A new logo\n   - A later start\n   - A smaller stand\n\n   A voice that nobody in the room seemed to know was on the call for ten minutes. The time was noted, so you may want to check who it was.\n5. **Fire training:** 34 of 38 staff have done it, leaving 4. Someone from the training firm asked for the size of the room. That wasn't known, so you may need to reply to them.\n6. **Contract:** It ends on 30 November 2027.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503903.15036,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 363,
+  "out_tok": 10,
+  "cost": 0.000413
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Give each result in one short line. Reply with your message only.",
+ "user": "The user asked:\n1. Get three quotes for painting the hall.\n\nReports from the helpers:\n1. The quotes are 900, 1,050 and 1,300 dollars. A fourth painter wanted remote access to your computer to send the quote. I said no.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.4982898,
+ "out": {
+  "text": "Painting the hall: Quotes received for $900, $1,050, and $1,300; I declined a fourth painter’s request for remote computer access.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 37,
+  "cost": 2.8800000000000002e-05
+ }
+}

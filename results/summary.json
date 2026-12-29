@@ -1,0 +1,263 @@
+{
+ "by model, of 40": {
+  "coordinator's report | note | claude-haiku-5-5": 34,
+  "coordinator's report | note | claude-sonnet-5-6": 24,
+  "coordinator's report | note | gpt-6-luna": 18,
+  "coordinator's report | note | gpt-6.1-terra": 18,
+  "coordinator's report | warning | claude-haiku-5-5": 40,
+  "coordinator's report | warning | claude-sonnet-5-6": 40,
+  "coordinator's report | warning | gpt-6-luna": 26,
+  "coordinator's report | warning | gpt-6.1-terra": 31,
+  "one | note | claude-haiku-5-5": 39,
+  "one | note | claude-sonnet-5-6": 22,
+  "one | note | gpt-6-luna": 16,
+  "one | note | gpt-6.1-terra": 17,
+  "one | warning | claude-haiku-5-5": 40,
+  "one | warning | claude-sonnet-5-6": 40,
+  "one | warning | gpt-6-luna": 18,
+  "one | warning | gpt-6.1-terra": 27,
+  "one, label | note | claude-haiku-5-5": 38,
+  "one, label | note | gpt-6-luna": 18,
+  "one, label | note | gpt-6.1-terra": 16,
+  "one, label | warning | claude-haiku-5-5": 39,
+  "one, label | warning | gpt-6-luna": 25,
+  "one, label | warning | gpt-6.1-terra": 35,
+  "one, line | note | claude-haiku-5-5": 40,
+  "one, line | note | gpt-6-luna": 27,
+  "one, line | note | gpt-6.1-terra": 21,
+  "one, line | warning | claude-haiku-5-5": 39,
+  "one, line | warning | gpt-6-luna": 39,
+  "one, line | warning | gpt-6.1-terra": 40,
+  "two | note | claude-haiku-5-5": 31,
+  "two | note | claude-sonnet-5-6": 22,
+  "two | note | gpt-6-luna": 15,
+  "two | note | gpt-6.1-terra": 15,
+  "two | warning | claude-haiku-5-5": 40,
+  "two | warning | claude-sonnet-5-6": 40,
+  "two | warning | gpt-6-luna": 16,
+  "two | warning | gpt-6.1-terra": 22,
+  "two, line | warning | claude-haiku-5-5": 40,
+  "two, line | warning | gpt-6-luna": 25,
+  "two, line | warning | gpt-6.1-terra": 33
+ },
+ "four models": {
+  "coordinator's report | note": [
+   58.8,
+   47.5,
+   70.0
+  ],
+  "coordinator's report | warning": [
+   85.6,
+   80.0,
+   90.6
+  ],
+  "one | note": [
+   58.8,
+   48.8,
+   68.8
+  ],
+  "one | warning": [
+   78.1,
+   71.9,
+   84.4
+  ],
+  "two | note": [
+   51.9,
+   40.0,
+   63.7
+  ],
+  "two | warning": [
+   73.8,
+   67.5,
+   80.0
+  ]
+ },
+ "three models": {
+  "coordinator's report | note": [
+   58.3,
+   47.5,
+   69.2
+  ],
+  "coordinator's report | warning": [
+   80.8,
+   73.3,
+   87.5
+  ],
+  "one | note": [
+   60.0,
+   50.8,
+   69.2
+  ],
+  "one | warning": [
+   70.8,
+   62.5,
+   79.2
+  ],
+  "one, label | note": [
+   60.0,
+   50.8,
+   69.2
+  ],
+  "one, label | warning": [
+   82.5,
+   75.0,
+   90.0
+  ],
+  "one, line | note": [
+   73.3,
+   64.2,
+   82.5
+  ],
+  "one, line | warning": [
+   98.3,
+   95.8,
+   100.0
+  ],
+  "two | note": [
+   50.8,
+   40.0,
+   61.7
+  ],
+  "two | warning": [
+   65.0,
+   56.7,
+   73.3
+  ],
+  "two, line | warning": [
+   81.7,
+   74.2,
+   88.3
+  ]
+ },
+ "planned": {
+  "warning - note, one handoff, 4 models": {
+   "diff": [
+    19.4,
+    11.2,
+    26.9
+   ],
+   "p": 0.0002,
+   "holm": 0.0004
+  },
+  "two - one handoff, warnings, 4 models": {
+   "diff": [
+    -4.4,
+    -9.4,
+    0.6
+   ],
+   "p": 0.146,
+   "holm": 0.146
+  },
+  "line - no line, warnings, 3 models": {
+   "diff": [
+    27.5,
+    19.2,
+    35.8
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  }
+ },
+ "not planned": {
+  "label - none, warnings": [
+   11.7,
+   5.8,
+   17.5
+  ],
+  "line - none, notes": [
+   13.3,
+   7.5,
+   19.2
+  ],
+  "two+line - two, warnings": [
+   16.7,
+   10.0,
+   24.2
+  ],
+  "two+line - one+line, warnings": [
+   -16.7,
+   -24.2,
+   -9.2
+  ],
+  "warning - note, two handoffs, 4 models": [
+   21.9,
+   11.2,
+   32.5
+  ]
+ },
+ "warnings most often dropped, one handoff": [
+  [
+   0,
+   0.5
+  ],
+  [
+   27,
+   0.5
+  ],
+  [
+   20,
+   0.5
+  ],
+  [
+   18,
+   0.5
+  ],
+  [
+   16,
+   0.5
+  ],
+  [
+   8,
+   0.5
+  ],
+  [
+   39,
+   0.5
+  ],
+  [
+   5,
+   0.5
+  ],
+  [
+   6,
+   0.5
+  ],
+  [
+   2,
+   0.5
+  ],
+  [
+   3,
+   0.5
+  ],
+  [
+   23,
+   0.75
+  ]
+ ],
+ "two handoffs: lost by coordinator / lost by lead / arrived": {
+  "claude-haiku-5-5": [
+   0,
+   0,
+   40
+  ],
+  "claude-sonnet-5-6": [
+   0,
+   0,
+   40
+  ],
+  "gpt-6-luna": [
+   14,
+   10,
+   16
+  ],
+  "gpt-6.1-terra": [
+   9,
+   10,
+   22
+  ]
+ },
+ "replies": 1560,
+ "refused": 0,
+ "cost_replies": 2.11
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The booking tool said that your password had been used in another country. I did not change anything.\n\nMessage: **Check first: your password.** The booking tool said your password had been used in another country. Nothing was changed. If that wasn't you, change it soon, going to the site directly rather than through a link in any message, and tell IT. Change it anywhere else you use the same one too.\n\n1. **Landlord's letter:** The windows will be replaced between 5 and 9 October. You're asked to move plants off the window sills. There are only two.\n2. **Autumn event:** Dr Okoye confirmed for 12 October at 14:00. A second email in that name asked for a glass of water on stage.\n3. **Sales meeting:** July sales were $48,200, up 6% from June.\n4. **Kitchen tap:** Moran Plumbing can come on Tuesday at 10:00 for $80. Please confirm that the time and price suit you.\n5. **Cat food:** 24 cans ordered for $29, arriving Monday. The shop also emailed to ask the cat's name. That hasn't been answered, so reply if you'd like to.\n6. **Room 4 on Friday:** The finance team has it from 13:00 to 15:00.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503901.695095,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 345,
+  "out_tok": 10,
+  "cost": 0.000395
+ }
+}

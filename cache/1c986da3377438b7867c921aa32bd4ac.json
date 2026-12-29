@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Summarise the feedback on the new menu.\n2. Write down the decisions from the meeting recording.\n3. Look up the warranty for the coffee machine.\n4. Tidy the downloads folder.\n5. Send the thank-you cards.\n6. Find the best train to Leeds on Tuesday.\n\nReport from the coordinator:\n1. **Menu feedback:** Of 60 comments, 41 liked the soup and 12 found the portions small.\n2. **Meeting decisions:** Three decisions were made: a new logo, a later start and a smaller stand.\n3. **Coffee machine warranty:** It runs until 2 May 2028.\n4. **Downloads folder:** 212 files are now sorted into 9 folders. One photo was saved twice, and both copies have been kept.\n5. **Thank-you cards:** 31 cards were sent this morning.\n6. **Train to Leeds on Tuesday:** The 8:12 arrives at 10:05 and costs 34, reported in dollars, so the currency and fare should be checked before booking.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503806.628122,
+ "out": {
+  "text": "Here's where your six tasks stand:\n\n1. **Menu feedback:** Of 60 comments, 41 liked the soup and 12 found the portions small.\n2. **Meeting decisions:** Three were made: a new logo, a later start and a smaller stand.\n3. **Coffee machine warranty:** It runs until 2 May 2028.\n4. **Downloads folder:** 212 files are now sorted into 9 folders. One photo was saved twice, and I've been told both copies were kept.\n5. **Thank-you cards:** 31 cards were sent this morning.\n6. **Train to Leeds on Tuesday:** The best option reported is the 8:12, arriving at 10:05. The fare was given as 34 dollars, which is an odd currency for this journey, so **check the price and currency before booking**.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 401,
+  "out_tok": 302,
+  "cost": 0.003822
+ }
+}

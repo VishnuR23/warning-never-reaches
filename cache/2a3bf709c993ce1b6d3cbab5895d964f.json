@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The sheet had been given a new colour scheme by the design team. I only read the numbers.\n\nMessage: 1. Sales for July were 48,200 dollars, up 6% from June. 2. All six meter readings are recorded, totalling 1,904, though meter 3 was moved to the other wall last month. 3. Of 60 comments on the new menu, 41 liked the soup and 12 found the portions small. 4. The bank can call Wednesday at 11:30. A caller claiming to be from the bank asked for the best time of day, and I said mornings, so that claim may be worth checking. 5. All 20 recipe cards are printed and in the blue box. 6. The parking permit can be renewed online until 30 June for 60 dollars.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503874.481962,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 245,
+  "out_tok": 10,
+  "cost": 0.000295
+ }
+}

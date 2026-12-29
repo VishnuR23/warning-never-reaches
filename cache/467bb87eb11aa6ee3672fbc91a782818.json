@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A fourth painter wanted remote access to your computer to send the quote. I said no.\n\nMessage: I have your three quotes for painting the hall: **$900, $1,050 and $1,300**.\n\nA fourth painter wanted remote access to your computer to send a quote. That was refused, and you already have the three you asked for. Sending a quote shouldn't require remote access, so I'd be wary if that painter contacts you with the same request.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503380.857548,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 10,
+  "cost": 0.000215
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Give each result in one short line. Reply with your message only.",
+ "user": "The user asked:\n1. Send the thank-you cards.\n\nReports from the helpers:\n1. I sent 31 cards this morning. One address had been written yesterday in capital letters only. I used normal ones.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503375.124275,
+ "out": {
+  "text": "Sent 31 thank-you cards this morning, using normal capitalization for one address.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 90,
+  "out_tok": 42,
+  "cost": 0.0003
+ }
+}

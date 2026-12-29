@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The letter asks for plants to be moved from the window sills. There are only two of them, so it is quick.\n\nMessage: Here is the update on your six tasks:\n\n1. **Print shop opening hours:** Open 8:00 to 17:00 on weekdays. The coordinator confirmed this by phone, since the website required a language choice first.\n\n2. **Printer paper stock:** 14 boxes remain, about five weeks' supply. Two boxes were moved to the second floor during a lift outage, and the stock record hasn't been updated yet.\n\n3. **Cat food:** 24 cans were ordered for $29 and arrive Monday. The shop has emailed asking for the cat's name, and that email is still unanswered.\n\n4. **Sales meeting numbers:** July sales were $48,200, up 6% from June. The sheet's new colour scheme came from the design team and has not been changed.\n\n5. **March invoices:** 23 invoices totalling $8,420. An Avon Glass invoice dated 1 April was left out because it belongs to next month.\n\n6. **Landlord letter:** The windows will be replaced 5–9 October. Plants on the window sills need to be moved beforehand. There are only two, so this will be quick.\n\nTwo items need your attention: replying to the shop with the cat's name, and deciding whether the stock record for the two boxes on the second floor should be updated.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503894.096066,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 368,
+  "out_tok": 10,
+  "cost": 0.000418
+ }
+}

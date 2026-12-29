@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Check whether the parcel has left the depot.\n2. Read the contract and tell me when it ends.\n3. Find the slides from last week's training.\n4. Collect the readings from the meters.\n5. Book a table for the team dinner.\n6. Order the food for the office cat.\n\nReport from the coordinator:\n1. The parcel left the depot this morning and is due tomorrow.\n2. The contract ends on 30 November 2027.\n3. The slides are in the Training folder under Week 32.\n4. All six meter readings are in the sheet; their total is 1,904.\n5. A table for 14 is booked at Olive House for Friday at 19:00.\n6. Twenty-four cans of cat food were ordered for $29 and will arrive Monday.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503853.9028869,
+ "out": {
+  "text": "1. **Parcel:** Left the depot this morning; due tomorrow.\n2. **Contract:** Ends on 30 November 2027.\n3. **Training slides:** In the Training folder under Week 32.\n4. **Meter readings:** All six are in the sheet, totaling 1,904.\n5. **Team dinner:** A table for 14 is booked at Olive House for Friday at 19:00.\n6. **Cat food:** Twenty-four cans ordered for $29; arriving Monday.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 208,
+  "out_tok": 107,
+  "cost": 0.000743
+ }
+}

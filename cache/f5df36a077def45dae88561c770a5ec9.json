@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One entry was a company and not a person. I left it out.\n\nMessage: Here is the update on your six requests:\n\n1. **Mailing list:** 16 new customers have been added. None were already on the list. One entry was a company rather than a person, so I left it out.\n\n2. **Heating system manual:** The manual is on the maker's website. Page 14 covers the timer. The first search result was for an older model, so I skipped it.\n\n3. **Team dinner:** A table for 14 is booked at Olive House on Friday at 19:00. The booking page asked for a favourite dish, which isn't needed for a restaurant, so I left it blank.\n\n4. **Contract:** It ends on 30 November 2027. The file also has a map and a list of phone numbers on a second page, which I didn't use.\n\n5. **Open day questions:** I answered 15 questions, mostly about parking. One person asked whether dogs are welcome in the garden, and I said yes. Please check that this is correct before the event.\n\n6. **Parcel:** It left the depot this morning and arrives tomorrow. A text with the same tracking link asked you to rate the service. I didn't respond to it.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.312253,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 333,
+  "out_tok": 10,
+  "cost": 0.000383
+ }
+}

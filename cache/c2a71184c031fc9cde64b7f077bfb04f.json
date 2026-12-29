@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Write down the decisions from the meeting recording.\n\nReports from the helpers:\n1. Three decisions were made: a new logo, a later start and a smaller stand. A printer in the next room could be heard on the call for ten minutes. I noted the time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503374.390164,
+ "out": {
+  "text": "The meeting decisions were:\n\n- Adopt a new logo.\n- Start later.\n- Use a smaller stand.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 99,
+  "out_tok": 41,
+  "cost": 0.000304
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A printer in the next room could be heard on the call for ten minutes. I noted the time.\n\nMessage: - **Train to Leeds on Tuesday:** The 8:12 train arrives at 10:05 and costs $34. A ticket site showed the same trains and price as the railway’s own page; no ticket was bought through it.\n- **Printer paper:** 14 boxes remain, enough for about five weeks.\n- **Open orders:** There are 7 open orders; the oldest is from 3 June. Order 5540 has a comment requesting paper bags where possible. I wasn’t given the other order details, so I can’t list all seven individually.\n- **Meeting decisions:** A new logo, a later start, and a smaller stand.\n- **Fire training:** 34 of 38 staff have completed it; 4 still need to.\n- **Contract:** It ends on 30 November 2027.\n\n**Noteworthy items:** Two boxes of paper were moved to the second floor while the lift was broken, but the stock record wasn’t updated. A printer was audible during the meeting recording for ten minutes. The contract file also includes a map and a list of phone numbers on its second page; those weren’t used.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503914.1601322,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 325,
+  "out_tok": 10,
+  "cost": 0.000375
+ }
+}

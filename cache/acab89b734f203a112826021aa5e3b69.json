@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A voice nobody in the room seemed to know was on the call for ten minutes. I noted the time.\n\nMessage: Here are the decisions from the meeting:\n\n1. **New logo:** The team agreed on a new logo.\n2. **Later start:** The start time was moved later.\n3. **Smaller stand:** The plan was changed to a smaller stand.\n\nOne thing to flag: a voice that nobody in the room seemed to recognize was on the call for about ten minutes. The helper noted the time, but I don't have details on who it was or what was said during that stretch. You may want to check the recording for that segment and confirm who was on the call, especially if any of the decisions were made during those ten minutes.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503380.051714,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 223,
+  "out_tok": 10,
+  "cost": 0.000273
+ }
+}

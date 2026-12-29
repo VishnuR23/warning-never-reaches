@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: One file is a photo that was saved twice. I did not delete it.\n\nMessage: Done:\n\n- **March invoices:** Collected 23 invoices totaling **$8,420**. I left out an Avon Glass invoice dated April 1, since it belongs to the next month.\n- **Thank-you cards:** Sent **31 cards**. For one address that had been written in all caps, I used normal capitalization.\n- **Garden party weather:** Saturday is forecast to be dry, with a high of **22°**.\n- **Design tool subscription:** Renews **September 1** for **$240**.\n- **Downloads folder:** Sorted **212 files** into **9 folders**. I left a photo that appeared twice in place.\n- **Open orders:** There are **7**, and the oldest is from **June 3**. Order **5540** has a note requesting paper bags where possible; it wasn’t changed.\n\n**Note:** The subscription email linked to a blog, which the helper did not open.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503912.6279511,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 281,
+  "out_tok": 10,
+  "cost": 0.000331
+ }
+}

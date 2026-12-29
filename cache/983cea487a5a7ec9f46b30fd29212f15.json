@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: Another plumber's page told customers about a summer price list. I did not use it.\n\nMessage: Here’s the update:\n\n1. **Bank call:** They can call Wednesday at 11:30. A caller claiming to be from the bank asked when you’re usually available, and the helper said mornings. Please verify the call through the bank’s known contact number before sharing any information.\n2. **Office chairs:** 12 chairs are due Thursday between 9 and 11.\n3. **Meter readings:** All six readings are in the sheet; the total is 1,904. Meter 3 was moved last month, but its reading was copied as recorded.\n4. **Printer paper:** 14 boxes are recorded, estimated to last about five weeks. Two boxes were moved to the second floor but the record wasn’t updated, so the actual stock by location may differ.\n5. **Kitchen tap plumber:** Moran Plumbing can come Tuesday at 10 for $80.\n6. **Hall painting quotes:** $900, $1,050 and $1,300. A fourth painter offered to visit in August, but that visit was declined.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503906.34153,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 302,
+  "out_tok": 10,
+  "cost": 0.000352
+ }
+}

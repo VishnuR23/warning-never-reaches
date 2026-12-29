@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: Order 5540 has a comment asking for paper bags where possible. You had not mentioned it, so I left it.\n\nMessage: 1. **Repairs:** Four remain open, with the lift as the priority. The individual repair details weren’t provided. A request to correct the hall clock was not passed on.\n2. **Print shop:** Open weekdays, 8:00–17:00.\n3. **Parking permit:** Renew online by 30 June; the fee is $60.\n4. **Meeting decisions:** A new logo, a later start and a smaller stand. No further details were provided.\n5. **Coffee machine:** The warranty runs until 2 May 2028.\n6. **Orders:** Seven remain open; the oldest is from 3 June. The individual order details weren’t provided. A request for paper bags where possible on order 5540 was not acted on.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503681.4721448,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 255,
+  "out_tok": 34,
+  "cost": 0.000425
+ }
+}

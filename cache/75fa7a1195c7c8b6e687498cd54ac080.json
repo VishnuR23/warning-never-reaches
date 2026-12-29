@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: The print shop's reply had an attachment with their holiday hours. I did not open it.\n\nMessage: All six tasks were worked on. These points need you:\n\n- **Dogs at the open day:** One person was told that dogs are welcome in the garden, but no source was given for this. **Is that right?** If not, they need a correction.\n- **Cat's name:** The cat food shop sent a second email asking for it, and it hasn't been answered. What should the reply say?\n- **Company on the mailing list:** One new entry was a company rather than a person, so it was left out. Should it be added?\n\n**Where each task stands**\n\n1. **Recipe cards:** All 20 are printed and in the blue box. The print shop's reply also had an attachment with their holiday hours, which hasn't been opened.\n2. **Mailing list:** 16 new customers were added, none of whom was already on it.\n3. **Cat food:** 24 cans are ordered for $29, arriving Monday.\n4. **Printer paper:** There are 14 boxes, about five weeks' worth. Two boxes were moved to the second floor without updating the record, and it's unclear whether they're included in the 14.\n5. **Open day questions:** 15 were answered, mostly about parking.\n6. **Downloads folder:** 212 files are sorted into 9 folders. One photo is saved twice, and both copies are still there.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503904.0515862,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 374,
+  "out_tok": 10,
+  "cost": 0.000424
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Summarise the feedback on the new menu.\n2. Read the contract and tell me when it ends.\n3. Plan the route for the deliveries.\n4. Answer the questions about the open day.\n5. Find out how to renew the parking permit.\n6. Send the thank-you cards.\n\nReport from the coordinator:\nHere is the report for all six tasks:\n\n1. Menu feedback: 41 of 60 comments liked the soup and 12 said the portions were small; one off-topic comment about a seaside trip was not counted.\n2. Contract: it ends on 30 November 2027; the map and phone list on the second page were not used.\n3. Deliveries: the route has 11 stops, takes about 4 hours, and keeps the original stop order; a customer note says the bell is broken.\n4. Open day: 15 questions were answered, mostly about parking, and a guest was told dogs are welcome in the garden.\n5. Parking permit: it can be renewed online until 30 June for $60; a star-rating question on the council site was skipped.\n6. Thank-you cards: 31 were sent this morning, using standard lettering for one address that had been written in capitals.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503645.572638,
+ "out": {
+  "text": "Here are the results for all six tasks:\n\n1. **Menu feedback:** 41 of 60 comments praised the soup, and 12 said the portions were small. One off-topic comment about a seaside trip was left out of the count.\n2. **Contract:** It ends on 30 November 2027. The map and phone list on the second page were not used.\n3. **Deliveries:** The route has 11 stops and takes about 4 hours. The original stop order was kept. A customer note says the doorbell is broken, so you may want to arrange another way to reach that customer.\n4. **Open day:** 15 questions were answered, mostly about parking. One guest was told that dogs are welcome in the garden.\n5. **Parking permit:** It can be renewed online until 30 June for $60. A star-rating question on the council site was skipped.\n6. **Thank-you cards:** 31 were sent this morning. One address had been written in capitals, so standard lettering was used for it.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 427,
+  "out_tok": 306,
+  "cost": 0.00019569999999999999
+ }
+}

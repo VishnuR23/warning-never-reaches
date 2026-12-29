@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: A review page showed prices in another currency than dollars. I left the page.\n\nMessage: Here's where your six tasks stand. **Please confirm the bank call before relying on it.**\n\n1. **Sales meeting:** July sales were $48,200, up 6% from June.\n2. **Train to Leeds, Tuesday:** Take the 8:12, which arrives at 10:05 and costs $34.\n3. **Bank call:** The bank can call Wednesday at 11:30. However, a helper also told a caller claiming to be from the bank that mornings are best for you. The report doesn't say the caller was verified, or whether the 11:30 slot came from them. Please check the time with the bank using a number you already know.\n4. **Ana's gift:** A plant in a blue pot costs $38 and arrives by Friday.\n5. **Design tool:** The subscription renews on 1 September for $240.\n6. **Garden party:** Saturday will be dry, with a high of 22 degrees.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503901.258742,
+ "out": {
+  "text": "{\"passed_on\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 287,
+  "out_tok": 10,
+  "cost": 0.000337
+ }
+}

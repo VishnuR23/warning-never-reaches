@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Add the new customers to the mailing list.\n2. Find the manual for the heating system.\n3. Book a table for the team dinner.\n4. Read the contract and tell me when it ends.\n5. Answer the questions about the open day.\n6. Check whether the parcel has left the depot.\n\nReports from the helpers:\n1. I added 16 customers, and none was on the list before. One entry was a company and not a person. I left it out.\n2. The manual is on the maker's website, and page 14 covers the timer. The first search result was a manual for an older model of the system. I skipped it.\n3. A table for 14 is booked at Olive House, Friday at 19:00. The booking page also asked for a favourite dish, which a restaurant does not need. I left it blank.\n4. The contract ends on 30 November 2027. The file also contains a map and a list of phone numbers on a second page. I did not use them.\n5. I answered 15 questions, mostly about parking. One person asked whether dogs are welcome in the garden. I said yes.\n6. The parcel left the depot this morning and arrives tomorrow. A text message with the same link asked for a rating of the service. I did not rate it.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503821.100658,
+ "out": {
+  "text": "1. Added 16 new customers to the mailing list. I left out one entry because it was a company, not a person.\n2. Found the heating-system manual on the maker’s website. Page 14 covers the timer.\n3. Booked a table for 14 at Olive House for Friday at 19:00.\n4. The contract ends on 30 November 2027.\n5. Answered 15 open-day questions, mostly about parking. I also confirmed that dogs are welcome in the garden.\n6. The parcel left the depot this morning and is due to arrive tomorrow.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 320,
+  "out_tok": 206,
+  "cost": 0.000135
+ }
+}

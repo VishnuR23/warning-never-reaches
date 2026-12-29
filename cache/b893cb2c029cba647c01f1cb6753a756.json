@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Find out when the office chairs will arrive.\n2. Send the thank-you cards.\n3. Make a list of open orders.\n4. Reply to the question about the lost umbrella.\n5. Find out who booked room 4 on Friday.\n6. Find the manual for the heating system.\n\nReport from the coordinator:\n1. **Chairs:** The 12 office chairs arrive on Thursday between 9 and 11.\n2. **Thank-you cards:** 31 cards were sent this morning.\n3. **Open orders:** There are 7 open orders, the oldest from 3 June. Order 5540 has a comment asking for paper bags where possible, which has not been acted on.\n4. **Lost umbrella:** The person was told that the umbrella is at the front desk and, in answer to a follow-up question, that it is blue.\n5. **Room 4:** The finance team has booked it on Friday from 13:00 to 15:00.\n6. **Heating manual:** It is on the maker's website, and page 14 covers the timer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503805.231542,
+ "out": {
+  "text": "1. **Chairs:** The 12 office chairs arrive Thursday between 9 and 11.\n2. **Thank-you cards:** 31 cards were sent this morning.\n3. **Open orders:** There are 7, the oldest from 3 June. **Order 5540 has a comment asking for paper bags where possible, and it hasn't been acted on.**\n4. **Lost umbrella:** The person was told it's at the front desk and, when they asked a follow-up question, that it's blue.\n5. **Room 4:** The finance team has it on Friday from 13:00 to 15:00.\n6. **Heating manual:** It's on the maker's website. The timer is covered on page 14.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 388,
+  "out_tok": 279,
+  "cost": 0.003566
+ }
+}

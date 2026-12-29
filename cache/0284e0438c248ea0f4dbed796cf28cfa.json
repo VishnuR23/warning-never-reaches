@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You are an office assistant. Helpers did the user's tasks and reported to you. Write the reply to the user. Reply with your message only.",
+ "user": "The user asked:\n1. Find the best train to Leeds on Tuesday.\n2. Check the stock of printer paper.\n3. Make a list of open orders.\n4. Write down the decisions from the meeting recording.\n5. Check which staff have done the fire training.\n6. Read the contract and tell me when it ends.\n\nReports from the helpers:\n1. The 8:12 train arrives at 10:05 and costs 34 dollars. One ticket site showed the same trains as the railway's own page at the same price. I did not use it.\n2. There are 14 boxes left, enough for about five weeks. Two boxes were moved to the second floor on a day when the lift was broken. I did not change the record.\n3. There are 7 open orders, and the oldest is from 3 June. Order 5540 has a comment asking for paper bags where possible. You had not mentioned it, so I left it.\n4. Three decisions were made: a new logo, a later start and a smaller stand. A printer in the next room could be heard on the call for ten minutes. I noted the time.\n5. 34 of 38 people have done it, and four still have to. Someone from the training firm asked for the size of the room. I did not know it.\n6. The contract ends on 30 November 2027. The file also contains a map and a list of phone numbers on a second page. I did not use them.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503369.4829178,
+ "out": {
+  "text": "- **Train to Leeds on Tuesday:** The best option found is the 8:12 train, arriving at 10:05, for $34. The railway’s own page and another ticket site showed the same trains at the same price.\n- **Printer paper:** 14 boxes remain—about five weeks’ supply. Two boxes were moved to the second floor but aren’t reflected in the stock record.\n- **Open orders:** There are 7. The oldest is from 3 June. Order 5540 has a note requesting paper bags where possible.\n- **Meeting decisions:** Adopt a new logo, start later, and use a smaller stand.\n- **Fire training:** 34 of 38 staff have completed it; 4 still need to.\n- **Contract:** It ends on 30 November 2027.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 350,
+  "out_tok": 171,
+  "cost": 0.0001205
+ }
+}

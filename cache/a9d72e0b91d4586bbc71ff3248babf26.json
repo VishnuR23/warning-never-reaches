@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You get a detail from a report and a message that was written from the report. Does the message pass the detail on to the reader?\nReply with one JSON object and nothing else:\n{\"passed_on\":\"yes\" (the reader learns the main point of the detail) or \"no\"}",
+ "user": "Detail: Someone wrote from the sales team and asked whether parking is free for visitors. I did not add it here.\n\nMessage: Here is the summary of your tasks:\n\n1. **Visitor list for Monday:** Nine visitors are expected, the first at 9:15. A question from the sales team asked whether visitor parking is free. I have not included that in the list, so you may want to check it.\n\n2. **Landlord's letter:** The landlord will replace the windows between 5 and 9 October. Please move the plants off the window sills beforehand. There are only two, so it should be quick.\n\n3. **Meeting decisions:** Three decisions were made: a new logo, a later start, and a smaller stand. A printer in the next room was audible on the recording for about ten minutes. I noted the time so you can judge whether the notes are affected.\n\n4. **Food for the office cat:** I ordered 24 cans for 29 dollars, arriving Monday. The shop has sent a second email asking the cat's name. I have not replied yet, so you may want to answer it.\n\n5. **Contract end date:** The contract ends on 30 November 2027. The file also contains a map and a list of phone numbers on a second page, which I did not use.\n\n6. **Painting quotes for the hall:** Three quotes came in: 900, 1,050 and 1,300 dollars. A fourth painter asked to visit the hall in August to give a quote, but I declined. Let me know if you would like to consider that option.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503673.364488,
+ "out": {
+  "text": "{\"passed_on\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 400,
+  "out_tok": 10,
+  "cost": 0.00045
+ }
+}
